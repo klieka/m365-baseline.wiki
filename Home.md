@@ -12,10 +12,10 @@ Access reviews enable administrators to establish an efficient automated process
 
 _How to implement_
 
-1. **Create Security Groups for high privileged and other roles and assign as eligible:**
+1. Create Security Groups for high privileged and other roles and assign as eligible:
 ![image](https://github.com/klieka/klieka.github.io/assets/168641483/d22c6a63-daf8-490d-ba0d-eafd3d5c3860)
 
-2. **STEP 02:** Repeat the previsous step and use the following naming convention for high privileged roles:
+2. Repeat the previsous step and use the following naming convention for high privileged roles:
 2. ```
 2. # rcmc-entraid-sg-pim-global-administrator
 2. # rcmc-entraid-sg-pim-role-administrator
@@ -27,7 +27,7 @@ _How to implement_
 2. ```
 2. Direct link: https://portal.azure.com/#view/Microsoft_AAD_IAM/RolesManagementMenuBlade/~/AllRoles/adminUnitObjectId//resourceScope/%2F
 
-- [X] STEP 03: Repeat the previous step and use the following naming convention for other privileged roles:
+Repeat the previous step and use the following naming convention for other privileged roles:
 ```
 # rcmc-entraid-sg-pim-global-reader
 # rcmc-entraid-sg-pim-exchange-administrator
