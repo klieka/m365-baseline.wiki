@@ -27,7 +27,7 @@ _How to implement_
 > ```
 > Direct link: https://portal.azure.com/#view/Microsoft_AAD_IAM/RolesManagementMenuBlade/~/AllRoles/adminUnitObjectId//resourceScope/%2F
 
-> - STEP 03: Repeat the previous step and use the following naming convention for other privileged roles:
+> STEP 03: Repeat the previous step and use the following naming convention for other privileged roles:
 > ```
 > # rcmc-entraid-sg-pim-global-reader
 > # rcmc-entraid-sg-pim-exchange-administrator
