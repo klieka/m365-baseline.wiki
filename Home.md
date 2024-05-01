@@ -12,7 +12,7 @@ Access reviews enable administrators to establish an efficient automated process
 
 _How to implement_
 
-> Step 1: Create Security Groups for high privileged and other roles and assign as eligible:
+> **Step 01:** Create Security Groups for high privileged and other roles and assign as eligible:
 > ![image](https://github.com/klieka/klieka.github.io/assets/168641483/d22c6a63-daf8-490d-ba0d-eafd3d5c3860)
 
 > - [X] Use the following naming convention for high privileged roles:
