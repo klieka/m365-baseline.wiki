@@ -37,19 +37,19 @@ _How to implement_
 > # rcmc-entraid-sg-pim-teams-administrator
 > ```
 
-> STEP 04: Use the following setting and naming convention for access reviews:
-> ![image](https://github.com/klieka/m365-baseline/assets/168641483/6966e7ca-319f-410b-bc66-c113de86bdd4)
-> ```
-> # Review name:                            rcmc-pim-review-global-administrator
-> # Frequency:                              Weekly
-> # Role:                                   Global Administrator
-> # Assigment Type:                         All active and eligible assigments
-> # Reviewers:                              rcmc-entraid-sg-review-global-administrator
-> # Auto apply results to resource:         Enabled
-> # If reviewers don't respond:             Remove access
-> # At end of review, send notification to: rcmc-pim-review-global-administrator
-> ```
-> https://portal.azure.com/#view/Microsoft_Azure_PIMCommon/ResourceMenuBlade/~/AccessReviews/resourceId//resourceType/tenant/provider/aadroles
+STEP 04: Use the following setting and naming convention for access reviews:
+![image](https://github.com/klieka/m365-baseline/assets/168641483/6966e7ca-319f-410b-bc66-c113de86bdd4)
+```
+# Review name:                            rcmc-pim-review-global-administrator
+# Frequency:                              Weekly
+# Role:                                   Global Administrator
+# Assigment Type:                         All active and eligible assigments
+# Reviewers:                              rcmc-entraid-sg-review-global-administrator
+# Auto apply results to resource:         Enabled
+# If reviewers don't respond:             Remove access
+# At end of review, send notification to: rcmc-pim-review-global-administrator
+```
+Direct link: https://portal.azure.com/#view/Microsoft_Azure_PIMCommon/ResourceMenuBlade/~/AccessReviews/resourceId//resourceType/tenant/provider/aadroles
 
 
 
@@ -58,6 +58,3 @@ Device Lifecycle Management
 https://www.tbone.se/2024/02/09/cleaning-up-inactive-intune-and-entra-id-devices
 
 
-
-
-Welcome to the klieka.github.io wiki!
