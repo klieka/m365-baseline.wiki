@@ -15,7 +15,7 @@ _How to implement_
 - [X] **STEP 01:** Create Security Groups for high privileged and other roles and assign as eligible:
 ![image](https://github.com/klieka/klieka.github.io/assets/168641483/d22c6a63-daf8-490d-ba0d-eafd3d5c3860)
 
-**STEP 02:** Repeat the previsous step and use the following naming convention for high privileged roles:
+- [X] **STEP 02:** Repeat the previsous step and use the following naming convention for high privileged roles:
 ```
 # rcmc-entraid-sg-pim-global-administrator
 # rcmc-entraid-sg-pim-role-administrator
@@ -25,19 +25,18 @@ _How to implement_
 # rcmc-entraid-sg-pim-site-administrator
 # rcmc-entraid-sg-pim-billing-administrator
 ```
-> Direct link: https://portal.azure.com/#view/Microsoft_AAD_IAM/RolesManagementMenuBlade/~/AllRoles/adminUnitObjectId//resourceScope/%2F
+Direct link: https://portal.azure.com/#view/Microsoft_AAD_IAM/RolesManagementMenuBlade/~/AllRoles/adminUnitObjectId//resourceScope/%2F
 
-> STEP 03: Repeat the previous step and use the following naming convention for other privileged roles:
-> ```
-> # rcmc-entraid-sg-pim-global-reader
-> # rcmc-entraid-sg-pim-exchange-administrator
-> # rcmc-entraid-sg-pim-sharepoint-administrator
-> # rcmc-entraid-sg-pim-dynamics-administrator
-> # rcmc-entraid-sg-pim-intune-administrator
-> # rcmc-entraid-sg-pim-teams-administrator
-> ```
-
-STEP 04: Use the following setting and naming convention for access reviews:
+- [X] STEP 03: Repeat the previous step and use the following naming convention for other privileged roles:
+```
+# rcmc-entraid-sg-pim-global-reader
+# rcmc-entraid-sg-pim-exchange-administrator
+# rcmc-entraid-sg-pim-sharepoint-administrator
+# rcmc-entraid-sg-pim-dynamics-administrator
+# rcmc-entraid-sg-pim-intune-administrator
+# rcmc-entraid-sg-pim-teams-administrator
+```
+- [X] STEP 04: Use the following setting and naming convention for access reviews:
 ![image](https://github.com/klieka/m365-baseline/assets/168641483/6966e7ca-319f-410b-bc66-c113de86bdd4)
 ```
 # Review name:                            rcmc-pim-review-global-administrator
