@@ -16,8 +16,6 @@ _How to implement_
 > ![image](https://github.com/klieka/klieka.github.io/assets/168641483/d22c6a63-daf8-490d-ba0d-eafd3d5c3860)
 
 
-***
-
 > **STEP 02:** Repeat the previsous step and use the following naming convention for high privileged roles:
 > ```
 > # rcmc-entraid-sg-pim-global-administrator
