@@ -12,29 +12,29 @@ Access reviews enable administrators to establish an efficient automated process
 
 _How to implement_
 
-Create Security Groups for high privileged and other roles and assign as eligible:
-![image](https://github.com/klieka/klieka.github.io/assets/168641483/d22c6a63-daf8-490d-ba0d-eafd3d5c3860)
+> Create Security Groups for high privileged and other roles and assign as eligible:
+> ![image](https://github.com/klieka/klieka.github.io/assets/168641483/d22c6a63-daf8-490d-ba0d-eafd3d5c3860)
 
-- [X] Use the following naming convention for high privileged roles:
-```
-# rcmc-entraid-sg-pim-global-administrator
-# rcmc-entraid-sg-pim-role-administrator
-# rcmc-entraid-sg-pim-application-administrator
-# rcmc-entraid-sg-pim-compliance-administrator
-# rcmc-entraid-sg-pim-security-administrator
-# rcmc-entraid-sg-pim-site-administrator
-# rcmc-entraid-sg-pim-billing-administrator
-```
-https://portal.azure.com/#view/Microsoft_AAD_IAM/RolesManagementMenuBlade/~/AllRoles/adminUnitObjectId//resourceScope/%2F
-- [X] Use the following naming convention for other privileged roles:
-```
-# rcmc-entraid-sg-pim-global-reader
-# rcmc-entraid-sg-pim-exchange-administrator
-# rcmc-entraid-sg-pim-sharepoint-administrator
-# rcmc-entraid-sg-pim-dynamics-administrator
-# rcmc-entraid-sg-pim-intune-administrator
-# rcmc-entraid-sg-pim-teams-administrator
-```
+> - [X] Use the following naming convention for high privileged roles:
+> ```
+> # rcmc-entraid-sg-pim-global-administrator
+> # rcmc-entraid-sg-pim-role-administrator
+> # rcmc-entraid-sg-pim-application-administrator
+> # rcmc-entraid-sg-pim-compliance-administrator
+> # rcmc-entraid-sg-pim-security-administrator
+> # rcmc-entraid-sg-pim-site-administrator
+> # rcmc-entraid-sg-pim-billing-administrator
+> ```
+> https://portal.azure.com/#view/Microsoft_AAD_IAM/RolesManagementMenuBlade/~/AllRoles/adminUnitObjectId//resourceScope/%2F
+> - [X] Use the following naming convention for other privileged roles:
+> ```
+> # rcmc-entraid-sg-pim-global-reader
+> # rcmc-entraid-sg-pim-exchange-administrator
+> # rcmc-entraid-sg-pim-sharepoint-administrator
+> # rcmc-entraid-sg-pim-dynamics-administrator
+> # rcmc-entraid-sg-pim-intune-administrator
+> # rcmc-entraid-sg-pim-teams-administrator
+> ```
 - [X] Use the following setting and naming convention for access reviews:
 ![image.png](/.attachments/image-8e45e813-38b2-4df9-beeb-093b39e17612.png)
 ```
