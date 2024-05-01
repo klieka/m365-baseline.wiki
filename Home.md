@@ -25,6 +25,8 @@ _How to implement_
 > # rcmc-entraid-sg-pim-site-administrator
 > # rcmc-entraid-sg-pim-billing-administrator
 > ```
+![image](https://github.com/klieka/m365-baseline/assets/168641483/9d1a450c-7750-41e2-9869-a40c22aaee80)
+
 > https://portal.azure.com/#view/Microsoft_AAD_IAM/RolesManagementMenuBlade/~/AllRoles/adminUnitObjectId//resourceScope/%2F
 
 > - STEP 03: Repeat the previous step and use the following naming convention for other privileged roles:
