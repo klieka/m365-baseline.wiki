@@ -12,10 +12,10 @@ Access reviews enable administrators to establish an efficient automated process
 
 _How to implement_
 
-> **STEP 01:** Create Security Groups for high privileged and other roles and assign as eligible:
-> ![image](https://github.com/klieka/klieka.github.io/assets/168641483/d22c6a63-daf8-490d-ba0d-eafd3d5c3860)
+- [X] **STEP 01:** Create Security Groups for high privileged and other roles and assign as eligible:
+![image](https://github.com/klieka/klieka.github.io/assets/168641483/d22c6a63-daf8-490d-ba0d-eafd3d5c3860)
 
-> **STEP 02:** Repeat the previsous step and use the following naming convention for high privileged roles:
+**STEP 02:** Repeat the previsous step and use the following naming convention for high privileged roles:
 ```
 # rcmc-entraid-sg-pim-global-administrator
 # rcmc-entraid-sg-pim-role-administrator
