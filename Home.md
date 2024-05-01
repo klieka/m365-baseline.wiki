@@ -26,7 +26,7 @@ _How to implement_
 # rcmc-entraid-sg-pim-billing-administrator
 ```
 
-3. Repeat the previous step and use the following naming convention for other privileged roles:
+- [X] Repeat the previous step and use the following naming convention for other privileged roles:
 ```
 # rcmc-entraid-sg-pim-global-reader
 # rcmc-entraid-sg-pim-exchange-administrator
@@ -35,8 +35,8 @@ _How to implement_
 # rcmc-entraid-sg-pim-intune-administrator
 # rcmc-entraid-sg-pim-teams-administrator
 ```
-- [X] STEP 04: Use the following setting and naming convention for access reviews:
-![image](https://github.com/klieka/m365-baseline/assets/168641483/6966e7ca-319f-410b-bc66-c113de86bdd4)
+- [X] Use the following setting and naming convention for access reviews:
+![image](https://github.com/klieka/m365-baseline/assets/168641483/3e772b7c-f6b7-42fb-b542-f80e8769b52e)
 ```
 # Review name:                            rcmc-pim-review-global-administrator
 # Frequency:                              Weekly
