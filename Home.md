@@ -10,7 +10,7 @@
 - [X] **Ensure 'Access reviews' for high privileged Azure AD roles are configured**
 Access reviews enable administrators to establish an efficient automated process for reviewing group memberships, access to enterprise applications, and role assignments. These reviews can be scheduled to recur regularly, with flexible options for delegating the task of reviewing membership to different members of the organization. Ensure `Access reviews` for high privileged Azure AD roles are done no less frequently than `weekly`. 
 
-* > **How to implement
+* How to implement
 Create Security Groups for high privileged and other roles and assign as eligible:
 ![image](https://github.com/klieka/klieka.github.io/assets/168641483/d22c6a63-daf8-490d-ba0d-eafd3d5c3860)
 
