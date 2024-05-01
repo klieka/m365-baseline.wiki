@@ -15,17 +15,17 @@ _How to implement_
 1. **Create Security Groups for high privileged and other roles and assign as eligible:**
 ![image](https://github.com/klieka/klieka.github.io/assets/168641483/d22c6a63-daf8-490d-ba0d-eafd3d5c3860)
 
-- [X] **STEP 02:** Repeat the previsous step and use the following naming convention for high privileged roles:
-```
-# rcmc-entraid-sg-pim-global-administrator
-# rcmc-entraid-sg-pim-role-administrator
-# rcmc-entraid-sg-pim-application-administrator
-# rcmc-entraid-sg-pim-compliance-administrator
-# rcmc-entraid-sg-pim-security-administrator
-# rcmc-entraid-sg-pim-site-administrator
-# rcmc-entraid-sg-pim-billing-administrator
-```
-Direct link: https://portal.azure.com/#view/Microsoft_AAD_IAM/RolesManagementMenuBlade/~/AllRoles/adminUnitObjectId//resourceScope/%2F
+2. **STEP 02:** Repeat the previsous step and use the following naming convention for high privileged roles:
+2. ```
+2. # rcmc-entraid-sg-pim-global-administrator
+2. # rcmc-entraid-sg-pim-role-administrator
+2. # rcmc-entraid-sg-pim-application-administrator
+2. # rcmc-entraid-sg-pim-compliance-administrator
+2. # rcmc-entraid-sg-pim-security-administrator
+2. # rcmc-entraid-sg-pim-site-administrator
+2. # rcmc-entraid-sg-pim-billing-administrator
+2. ```
+2. Direct link: https://portal.azure.com/#view/Microsoft_AAD_IAM/RolesManagementMenuBlade/~/AllRoles/adminUnitObjectId//resourceScope/%2F
 
 - [X] STEP 03: Repeat the previous step and use the following naming convention for other privileged roles:
 ```
