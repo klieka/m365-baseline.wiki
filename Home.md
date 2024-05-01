@@ -6,7 +6,7 @@
 
 # CIS Benchmark Recommendations
 
-### 5.3.3 M365 Foundation
+### CIS Control ID: 5.3.3 
 - [ ] **Ensure 'Access reviews' for high privileged Azure AD roles are configured**
 > Access reviews enable administrators to establish an efficient automated process for reviewing group memberships, access to enterprise applications, and role assignments. These reviews can be scheduled to recur regularly, with flexible options for delegating the task of reviewing membership to different members of the organization. Ensure `Access reviews` for high privileged Azure AD roles are done no less frequently than `weekly`. 
 
