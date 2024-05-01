@@ -16,7 +16,7 @@ _How to implement_
 ![image](https://github.com/klieka/klieka.github.io/assets/168641483/d22c6a63-daf8-490d-ba0d-eafd3d5c3860)
 
 2. Repeat the previsous step and use the following naming convention for high privileged roles:
-> ```
+```
 # rcmc-entraid-sg-pim-global-administrator
 # rcmc-entraid-sg-pim-role-administrator
 # rcmc-entraid-sg-pim-application-administrator
@@ -27,7 +27,7 @@ _How to implement_
 ```
 2. Direct link: https://portal.azure.com/#view/Microsoft_AAD_IAM/RolesManagementMenuBlade/~/AllRoles/adminUnitObjectId//resourceScope/%2F
 
-Repeat the previous step and use the following naming convention for other privileged roles:
+3. Repeat the previous step and use the following naming convention for other privileged roles:
 ```
 # rcmc-entraid-sg-pim-global-reader
 # rcmc-entraid-sg-pim-exchange-administrator
