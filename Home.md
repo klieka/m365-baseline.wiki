@@ -37,19 +37,19 @@ _How to implement_
 > # rcmc-entraid-sg-pim-teams-administrator
 > ```
 
-- [X] Use the following setting and naming convention for access reviews:
-![image.png](/.attachments/image-8e45e813-38b2-4df9-beeb-093b39e17612.png)
-```
-# Review name:                            rcmc-pim-review-global-administrator
-# Frequency:                              Weekly
-# Role:                                   Global Administrator
-# Assigment Type:                         All active and eligible assigments
-# Reviewers:                              rcmc-entraid-sg-review-global-administrator
-# Auto apply results to resource:         Enabled
-# If reviewers don't respond:             Remove access
-# At end of review, send notification to: rcmc-pim-review-global-administrator
-```
-https://portal.azure.com/#view/Microsoft_Azure_PIMCommon/ResourceMenuBlade/~/AccessReviews/resourceId//resourceType/tenant/provider/aadroles
+> STEP 04: Use the following setting and naming convention for access reviews:
+> ![image](https://github.com/klieka/m365-baseline/assets/168641483/6966e7ca-319f-410b-bc66-c113de86bdd4)
+> ```
+> # Review name:                            rcmc-pim-review-global-administrator
+> # Frequency:                              Weekly
+> # Role:                                   Global Administrator
+> # Assigment Type:                         All active and eligible assigments
+> # Reviewers:                              rcmc-entraid-sg-review-global-administrator
+> # Auto apply results to resource:         Enabled
+> # If reviewers don't respond:             Remove access
+> # At end of review, send notification to: rcmc-pim-review-global-administrator
+> ```
+> https://portal.azure.com/#view/Microsoft_Azure_PIMCommon/ResourceMenuBlade/~/AccessReviews/resourceId//resourceType/tenant/provider/aadroles
 
 
 
